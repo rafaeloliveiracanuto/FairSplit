@@ -1,0 +1,19 @@
+package com.example.fairsplit.ui.common
+
+import androidx.lifecycle.ViewModelProvider.AndroidViewModelFactory.Companion.APPLICATION_KEY
+import androidx.lifecycle.viewmodel.CreationExtras
+import androidx.lifecycle.viewmodel.initializer
+import androidx.lifecycle.viewmodel.viewModelFactory
+import com.example.fairsplit.AppContainer
+import com.example.fairsplit.FairSplitApplication
+import com.example.fairsplit.ui.people.RegisterPersonViewModel
+
+object AppViewModelProvider {
+
+    val Factory = viewModelFactory {
+        initializer { RegisterPersonViewModel(container().personRepository) }
+    }
+
+    private fun CreationExtras.container(): AppContainer =
+        (this[APPLICATION_KEY] as FairSplitApplication).container
+}

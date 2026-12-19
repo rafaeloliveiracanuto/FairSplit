@@ -1,4 +1,14 @@
 <resources>
     <string name="app_name">Fair Split</string>
     <string name="navigate_back">Voltar</string>
+
+    <string name="menu_register_people">Cadastrar Pessoas</string>
+
+    <string name="person_name_label">Nome</string>
+    <string name="register_button">Cadastrar</string>
+    <string name="participants_title">Pessoas no rateio</string>
+    <string name="no_participants">Nenhuma pessoa cadastrada.</string>
+    <string name="person_registered">Pessoa cadastrada.</string>
+    <string name="person_already_registered">Esta pessoa já está no rateio.</string>
+    <string name="error_empty_name">Informe o nome.</string>
 </resources>
