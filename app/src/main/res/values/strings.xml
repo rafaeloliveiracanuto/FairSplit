@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">Fair Split</string>
+    <string name="navigate_back">Voltar</string>
 </resources>
