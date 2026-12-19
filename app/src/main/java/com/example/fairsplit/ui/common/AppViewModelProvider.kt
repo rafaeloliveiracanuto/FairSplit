@@ -8,6 +8,7 @@ import com.example.fairsplit.AppContainer
 import com.example.fairsplit.FairSplitApplication
 import com.example.fairsplit.ui.expenses.AddExpenseViewModel
 import com.example.fairsplit.ui.people.RegisterPersonViewModel
+import com.example.fairsplit.ui.split.SplitBillViewModel
 
 object AppViewModelProvider {
 
@@ -15,6 +16,9 @@ object AppViewModelProvider {
         initializer { RegisterPersonViewModel(container().personRepository) }
         initializer {
             AddExpenseViewModel(container().personRepository, container().expenseRepository)
+        }
+        initializer {
+            SplitBillViewModel(container().personRepository, container().expenseRepository)
         }
     }
 

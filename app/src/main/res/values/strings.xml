@@ -4,6 +4,7 @@
 
     <string name="menu_register_people">Cadastrar Pessoas</string>
     <string name="menu_add_expenses">Lançar Despesas</string>
+    <string name="menu_split_bill">Ratear Conta</string>
 
     <string name="person_name_label">Nome</string>
     <string name="register_button">Cadastrar</string>
@@ -20,4 +21,7 @@
     <string name="expense_added">Despesa adicionada.</string>
     <string name="error_invalid_amount">Informe um valor válido.</string>
     <string name="error_select_payer">Selecione quem paga.</string>
+
+    <string name="no_split">Cadastre pessoas e lance despesas para ver o rateio.</string>
+    <string name="split_total">Total: %1$s</string>
 </resources>
