@@ -3,6 +3,7 @@
     <string name="navigate_back">Voltar</string>
 
     <string name="menu_register_people">Cadastrar Pessoas</string>
+    <string name="menu_add_expenses">Lançar Despesas</string>
 
     <string name="person_name_label">Nome</string>
     <string name="register_button">Cadastrar</string>
@@ -11,4 +12,12 @@
     <string name="person_registered">Pessoa cadastrada.</string>
     <string name="person_already_registered">Esta pessoa já está no rateio.</string>
     <string name="error_empty_name">Informe o nome.</string>
+
+    <string name="expense_amount_label">Valor da Despesa</string>
+    <string name="shared_expense_label">Despesa Compartilhada</string>
+    <string name="payer_label">Quem Paga</string>
+    <string name="add_expense_button">Adicionar Despesa</string>
+    <string name="expense_added">Despesa adicionada.</string>
+    <string name="error_invalid_amount">Informe um valor válido.</string>
+    <string name="error_select_payer">Selecione quem paga.</string>
 </resources>
